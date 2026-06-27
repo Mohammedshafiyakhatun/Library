@@ -16,7 +16,7 @@
     "express": "^5.2.1",
     "mongoose": "^9.7.3"
   },
-  "homepage": "https://github.com/Mohammedshafiyakhatun/LIBRARYMANAGEMENT",
+  "homepage": "https://github.com/Mohammedshafiyakhatun/Library",
   "scripts": {
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
