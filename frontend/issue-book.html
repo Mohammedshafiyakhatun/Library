@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Book</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Add New Book</h1>
+    <form id="addBookForm" class="form">
+      <input name="title" placeholder="Book Title" required />
+      <input name="author" placeholder="Author Name" required />
+      <input name="category" placeholder="Category" required />
+      <input name="isbn" placeholder="ISBN Number" required />
+      <input name="year" type="number" placeholder="Publication Year" required />
+      <input name="quantity" type="number" placeholder="Quantity" required />
+      <button type="submit">Submit</button>
+    </form>
+    <p id="message"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

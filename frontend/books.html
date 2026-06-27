@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Books - Library Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-container">
+      <h2 class="logo">📚 Library Manager</h2>
+      <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="books.html" class="active">Books</a></li>
+        <li><a href="add-book.html">Add Book</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="books-header">
+      <h1>📚 All Books</h1>
+      <button class="btn btn-primary" onclick="window.location.href='add-book.html'">+ Add New Book</button>
+    </div>
+
+    <div class="search-container">
+      <input type="text" id="searchInput" class="search-input" placeholder="🔍 Search by title, author, or category..." />
+    </div>
+
+    <div class="table-responsive">
+      <table class="books-table" id="booksTable">
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Category</th>
+            <th>ISBN</th>
+            <th>Year</th>
+            <th>Total</th>
+            <th>Available</th>
+          </tr>
+        </thead>
+        <tbody id="booksList">
+          <tr>
+            <td colspan="7" style="text-align: center; padding: 20px;">Loading books...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="button-group">
+      <button class="btn btn-secondary" onclick="window.location.href='dashboard.html'">← Back to Dashboard</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
