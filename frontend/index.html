@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Library Management System</h1>
+            <nav>
+                <button onclick="location.href='dashboard.html'">Dashboard</button>
+                <button onclick="location.href='books.html'">Books</button>
+                <button onclick="location.href='add-book.html'">Add Book</button>
+                <button onclick="location.href='issue-book.html'">Issue Book</button>
+                <button onclick="location.href='return-book.html'">Return Book</button>
+            </nav>
+        </header>
+
+        <main>
+            <section id="dashboard">
+                <h2>Dashboard Overview</h2>
+                
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <h3>Total Books</h3>
+                        <p id="totalBooks" class="stat-value">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Available Books</h3>
+                        <p id="availableBooks" class="stat-value">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Issued Books</h3>
+                        <p id="issuedBooks" class="stat-value">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Returned Today</h3>
+                        <p id="returnedToday" class="stat-value">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Total Students</h3>
+                        <p id="totalStudents" class="stat-value">0</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Library Management System. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
