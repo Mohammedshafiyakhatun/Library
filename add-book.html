@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Book - Library Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-container">
+      <h2 class="logo">📚 Library Manager</h2>
+      <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="books.html" class="active">Books</a></li>
+        <li><a href="add-book.html">Add Book</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="form-card">
+      <div class="form-header">
+        <h1>📖 Add New Book</h1>
+        <p>Fill in the details to add a new book to the library</p>
+      </div>
+      <form id="addBookForm" class="form">
+        <div class="form-group">
+          <label for="title">Book Title</label>
+          <input type="text" id="title" name="title" placeholder="Enter book title" required />
+        </div>
+        <div class="form-group">
+          <label for="author">Author Name</label>
+          <input type="text" id="author" name="author" placeholder="Enter author name" required />
+        </div>
+        <div class="form-group">
+          <label for="category">Category</label>
+          <input type="text" id="category" name="category" placeholder="e.g., Fiction, Science, History" required />
+        </div>
+        <div class="form-group">
+          <label for="isbn">ISBN Number</label>
+          <input type="text" id="isbn" name="isbn" placeholder="Enter ISBN" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="year">Publication Year</label>
+            <input type="number" id="year" name="year" placeholder="2024" required />
+          </div>
+          <div class="form-group">
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" name="quantity" placeholder="Number of copies" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary">✓ Add Book</button>
+      </form>
+      <div id="message" class="message"></div>
+      <button class="btn btn-secondary" onclick="window.location.href='books.html'" style="margin-top: 10px; width: 100%;">← Back to Books</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

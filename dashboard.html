@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-container">
+      <h2 class="logo">📚 Library Manager</h2>
+      <ul class="nav-links">
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="add-book.html">Add Book</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="form-header" style="text-align: center; margin-bottom: 40px;">
+      <h1 style="font-size: 2.5rem; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.2);">📊 Library Dashboard</h1>
+      <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem;">Welcome to the Library Management System</p>
+    </div>
+    
+    <div class="grid" id="statsGrid">
+      <div class="card">
+        <h2>📖 Total Books</h2>
+        <p id="totalBooks">0</p>
+      </div>
+      <div class="card">
+        <h2>✅ Available</h2>
+        <p id="availableBooks">0</p>
+      </div>
+      <div class="card">
+        <h2>📤 Issued</h2>
+        <p id="issuedBooks">0</p>
+      </div>
+      <div class="card">
+        <h2>📥 Returned Today</h2>
+        <p id="returnedToday">0</p>
+      </div>
+      <div class="card">
+        <h2>👥 Total Students</h2>
+        <p id="totalStudents">0</p>
+      </div>
+    </div>
+
+    <div class="button-group" style="justify-content: center; gap: 15px; margin-top: 40px;">
+      <button class="btn btn-primary" onclick="window.location.href='books.html'" style="padding: 14px 28px; font-size: 1.05rem;">📚 View All Books</button>
+      <button class="btn btn-primary" onclick="window.location.href='add-book.html'" style="padding: 14px 28px; font-size: 1.05rem;">➕ Add New Book</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
